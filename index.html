@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta
+      name="description"
+      content="Kenneth John B. Epili - Junior Software Developer portfolio, projects, skills, and contact information."
+    />
+    <meta name="author" content="Kenneth John B. Epili" />
+    <meta property="og:title" content="Kenneth John B. Epili — Portfolio" />
+    <meta
+      property="og:description"
+      content="Junior Software Developer portfolio and interactive web projects."
+    />
+    <meta property="og:type" content="website" />
+    <title>Kenneth John B. Epili — Junior Software Developer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header class="navbar">
+      <a href="#hero-scene" class="logo" aria-label="Kenneth Epili — home"> K.J.B.E. </a>
+
+      <nav id="nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Switch to sunlight mode"
+          aria-pressed="false"
+        >
+          ☀️
+        </button>
+
+        <button
+          id="menu-btn"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="nav"
+          aria-expanded="false"
+        >☰</button>
+      </div>
+    </header>
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <main id="main-content">
+      <section class="hero" id="hero-scene">
+        <div class="hero-inner">
+          <div class="hero-top">
+            <p id="greeting">HELLO</p>
+
+            <span> 2026 </span>
+          </div>
+
+          <div class="hero-main">
+            <div class="hero-title-row">
+              <h1>Kenneth John B. Epili</h1>
+
+              <div class="profile-photo" aria-label="Portrait of Kenneth John B. Epili">
+                <img src="profile.jpg/profile.jpg.png" alt="Kenneth John B. Epili" />
+              </div>
+            </div>
+
+            <div class="hero-bottom">
+              <h2>
+                Junior Software<br />
+                Developer
+              </h2>
+
+              <p>
+                I build clean, responsive and interactive digital experiences
+                while continuously improving my skills in software development.
+              </p>
+            </div>
+          </div>
+
+          <a href="#projects" class="scroll-link"> SCROLL TO EXPLORE ↓ </a>
+        </div>
+      </section>
+
+      <!-- =========================
+             ABOUT
+        ========================== -->
+
+      <section id="about" class="section">
+        <div class="section-heading">
+          <span> 1 </span>
+
+          <p>ABOUT</p>
+        </div>
+
+        <div class="about-grid">
+          <h2>Building my way into software development.</h2>
+
+          <div class="about-text">
+            <p>
+              I'm an IT graduate currently focused on becoming a Junior Software
+              Developer.
+            </p>
+
+            <p>
+              I'm learning modern web technologies, programming fundamentals and
+              software development by building real projects.
+            </p>
+
+            <p>
+              My goal is to create software that is simple, useful and enjoyable
+              to use.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+             SKILLS
+        ========================== -->
+
+      <section id="skills" class="section">
+        <div class="section-heading">
+          <span> 2 </span>
+
+          <p>SKILLS</p>
+        </div>
+
+        <h2 class="large-title">Technologies</h2>
+
+        <div class="skills-list">
+          <div class="skill">
+            <span> 01 </span>
+
+            <h3>HTML</h3>
+
+            <p>Structure & semantics</p>
+          </div>
+
+          <div class="skill">
+            <span> 02 </span>
+
+            <h3>CSS</h3>
+
+            <p>Responsive interfaces</p>
+          </div>
+
+          <div class="skill">
+            <span> 03 </span>
+
+            <h3>JavaScript</h3>
+
+            <p>Logic & interaction</p>
+          </div>
+
+          <div class="skill">
+            <span> 04 </span>
+
+            <h3>Git / GitHub</h3>
+
+            <p>Version control</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+             PROJECTS
+        ========================== -->
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <span> 3 </span>
+
+          <p>SELECTED WORK</p>
+        </div>
+
+        <div class="projects-header">
+          <h2 class="large-title">Projects</h2>
+
+          <p>
+            A collection of projects I'm building as I develop my software
+            development skills.
+          </p>
+        </div>
+
+        <div class="projects-list">
+          <article class="project" data-project="calculator" tabindex="0">
+            <div class="project-number">1</div>
+
+            <div class="project-info">
+              <h3>Calculator</h3>
+
+              <p>
+                A working calculator app for basic arithmetic, built with HTML,
+                CSS and JavaScript.
+              </p>
+
+              <div class="tags">
+                <span> HTML </span>
+
+                <span> CSS </span>
+
+                <span> JavaScript </span>
+              </div>
+            </div>
+
+            <button
+              class="project-arrow"
+              type="button"
+              aria-label="Open calculator"
+            >
+              ↗
+            </button>
+          </article>
+
+          <article class="project" data-project="todo" tabindex="0">
+            <div class="project-number">2</div>
+
+            <div class="project-info">
+              <h3>To-Do List</h3>
+
+              <p>
+                A focused task tracker for priorities, daily planning and staying
+                organized with a clean productivity workflow.
+              </p>
+
+              <div class="tags">
+                <span> HTML </span>
+
+                <span> CSS </span>
+
+                <span> JavaScript </span>
+              </div>
+            </div>
+
+            <button class="project-arrow" type="button" aria-label="Open todo app">
+              ↗
+            </button>
+          </article>
+
+          <article class="project" data-project="weather" tabindex="0">
+            <div class="project-number">3</div>
+
+            <div class="project-info">
+              <h3>Weather</h3>
+
+              <p>
+                A live weather dashboard with location search, hourly conditions
+                and a seven-day forecast powered by Open-Meteo.
+              </p>
+
+              <div class="tags">
+                <span> HTML </span>
+
+                <span> CSS </span>
+
+                <span> JavaScript </span>
+              </div>
+            </div>
+
+            <button class="project-arrow" type="button" aria-label="Open weather app">
+              ↗
+            </button>
+          </article>
+
+          <article class="project" data-project="pennywise" tabindex="0">
+            <div class="project-number">4</div>
+
+            <div class="project-info">
+              <h3>Pennywise Expense Tracker</h3>
+
+              <p>
+                A personal finance management application for tracking
+                income, expenses, monthly budgets, and financial reports.
+              </p>
+
+              <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Local Storage</span>
+              </div>
+            </div>
+
+            <button class="project-arrow" type="button" aria-label="Open Pennywise Expense Tracker">
+              ↗
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+             CONTACT
+        ========================== -->
+
+      <section id="contact" class="contact-section">
+        <div class="section-heading">
+          <span> 4 </span>
+
+          <p>CONTACT</p>
+        </div>
+
+        <h2>
+          Let's build<br />
+          something together.
+        </h2>
+
+        <div class="contact-details">
+          <a href="mailto:kennethepili06@gmail.com" class="email-link">
+            kennethepili06@gmail.com ↗
+          </a>
+
+          <a href="tel:+639280308250" class="phone-link">
+            09280308250
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+      <p>
+        ©
+        <span id="year"></span>
+        Kenneth John B. Epili
+      </p>
+
+      <p>Junior Software Developer</p>
+    </footer>
+
+    <div
+      class="project-modal"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Project preview"
+      aria-hidden="true"
+    >
+      <div class="modal-backdrop" data-close="true"></div>
+
+      <div
+        id="calculator-panel"
+        class="project-panel calculator-window"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="calculator-title"
+      >
+        <button class="modal-close" type="button" aria-label="Close calculator">
+          ×
+        </button>
+
+        <h3 id="calculator-title">Calculator</h3>
+
+        <div class="calculator" aria-live="polite">
+          <div class="calculator-display" id="calc-display">0</div>
+
+          <div class="calculator-grid">
+            <button class="calc-button function" type="button" data-value="C">
+              C
+            </button>
+            <button class="calc-button function" type="button" data-value="del">
+              ⌫
+            </button>
+            <button class="calc-button function" type="button" data-value="neg">
+              ±
+            </button>
+            <button
+              class="calc-button function"
+              type="button"
+              data-value="sqrt"
+            >
+              √
+            </button>
+
+            <button
+              class="calc-button function"
+              type="button"
+              data-value="square"
+            >
+              x²
+            </button>
+            <button class="calc-button operator" type="button" data-value="%">
+              %
+            </button>
+            <button class="calc-button operator" type="button" data-value="/">
+              ÷
+            </button>
+            <button class="calc-button operator" type="button" data-value="*">
+              ×
+            </button>
+
+            <button class="calc-button" type="button" data-value="7">7</button>
+            <button class="calc-button" type="button" data-value="8">8</button>
+            <button class="calc-button" type="button" data-value="9">9</button>
+            <button class="calc-button operator" type="button" data-value="-">
+              −
+            </button>
+
+            <button class="calc-button" type="button" data-value="4">4</button>
+            <button class="calc-button" type="button" data-value="5">5</button>
+            <button class="calc-button" type="button" data-value="6">6</button>
+            <button class="calc-button operator" type="button" data-value="+">
+              +
+            </button>
+
+            <button class="calc-button" type="button" data-value="1">1</button>
+            <button class="calc-button" type="button" data-value="2">2</button>
+            <button class="calc-button" type="button" data-value="3">3</button>
+            <button class="calc-button equals" type="button" data-value="=">
+              =
+            </button>
+
+            <button class="calc-button zero" type="button" data-value="0">
+              0
+            </button>
+            <button class="calc-button" type="button" data-value=".">.</button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        id="todo-panel"
+        class="project-panel todo-window"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="todo-title"
+      >
+        <button class="modal-close" type="button" aria-label="Close todo app">
+          ×
+        </button>
+
+        <div class="todo-app-header">
+          <div>
+            <p class="todo-kicker">Task Console</p>
+            <h3 id="todo-title">To-Do List</h3>
+          </div>
+
+          <span class="todo-pill" id="todo-status">0 active</span>
+        </div>
+
+        <form class="todo-app-form" id="todo-form">
+          <input
+            id="todo-input"
+            type="text"
+            maxlength="120"
+            placeholder="Add a new objective..."
+            aria-label="Add a new task"
+          />
+
+          <button type="submit">Add</button>
+        </form>
+
+        <div class="todo-controls" aria-label="Task filters">
+          <button class="todo-filter active" data-filter="all" type="button">
+            All
+          </button>
+
+          <button class="todo-filter" data-filter="active" type="button">
+            Active
+          </button>
+
+          <button class="todo-filter" data-filter="completed" type="button">
+            Done
+          </button>
+
+          <button class="todo-filter" data-filter="history" type="button">
+            History
+          </button>
+        </div>
+
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+        <div class="todo-footer">
+          <span id="todo-count">0 tasks left</span>
+          <button id="clear-completed" type="button">Clear complete</button>
+          <button id="clear-history" type="button" style="display: none">Clear history</button>
+        </div>
+      </div>
+
+      <div
+        id="weather-panel"
+        class="project-panel weather-window"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="weather-title"
+      >
+        <button class="modal-close" type="button" aria-label="Close weather app">
+          ×
+        </button>
+
+        <div class="weather-app-header">
+          <div class="weather-brand">
+            <span class="weather-brand-mark">J.</span>
+            <div>
+              <p class="todo-kicker">Live Conditions</p>
+              <h3 id="weather-title">Weather</h3>
+            </div>
+          </div>
+          <button id="weather-location-btn" class="weather-location-btn" type="button">
+            Use location
+          </button>
+        </div>
+
+        <form id="weather-search-form" class="weather-search-form">
+          <input id="weather-city-input" type="text" placeholder="Search for a city..." autocomplete="off" required />
+          <button type="submit">Search</button>
+        </form>
+
+        <p id="weather-status" class="weather-status" role="status"></p>
+
+        <div id="weather-content" class="weather-content hidden">
+          <section class="weather-current-card">
+            <div class="weather-current-top">
+              <div>
+                <p class="weather-eyebrow">Current Weather</p>
+                <h4 id="weather-location-name">--</h4>
+                <p id="weather-current-date">--</p>
+              </div>
+              <div class="weather-units" role="group" aria-label="Temperature unit">
+                <button id="weather-celsius" class="active" type="button">°C</button>
+                <button id="weather-fahrenheit" type="button">°F</button>
+              </div>
+            </div>
+
+            <div class="weather-current-main">
+              <span id="weather-icon" class="weather-icon">☀</span>
+              <div>
+                <div class="weather-temperature"><span id="weather-temperature">--</span><sup id="weather-temperature-unit">°C</sup></div>
+                <p id="weather-description">--</p>
+                <p class="weather-feels">Feels like <span id="weather-feels-like">--</span></p>
+              </div>
+            </div>
+
+            <div class="weather-details">
+              <div><small>Humidity</small><strong id="weather-humidity">--</strong></div>
+              <div><small>Wind</small><strong id="weather-wind">--</strong></div>
+              <div><small>Rain chance</small><strong id="weather-rain">--</strong></div>
+              <div><small>Visibility</small><strong id="weather-visibility">--</strong></div>
+            </div>
+          </section>
+
+          <section class="weather-forecast-section">
+            <p class="weather-eyebrow">Hourly Forecast</p>
+            <h4>Next 12 hours</h4>
+            <div id="weather-hourly" class="weather-hourly"></div>
+          </section>
+
+          <section class="weather-forecast-section">
+            <p class="weather-eyebrow">7-Day Forecast</p>
+            <h4>Coming days</h4>
+            <div id="weather-daily" class="weather-daily"></div>
+          </section>
+
+          <div class="weather-sun-grid">
+            <div><small>Sunrise</small><strong id="weather-sunrise">--</strong></div>
+            <div><small>Sunset</small><strong id="weather-sunset">--</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
